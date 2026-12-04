@@ -1,3 +1,7 @@
+/*
+Name     : Ved Dalsaniya
+Roll No. : IT134
+*/
 #include <stdio.h>
 
 /* returns address of the maximum element */
