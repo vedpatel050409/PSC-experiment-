@@ -17,7 +17,7 @@ int main()
         for (j = 0; j < n; j++)
             scanf("%d", (p + i * 10 + j));
 
-    /* compare matrix with its transpose: a[i][j] == a[j][i] */
+  
     for (i = 0; i < n && symmetric; i++)
         for (j = 0; j < n; j++)
             if (*(p + i * 10 + j) != *(p + j * 10 + i))
