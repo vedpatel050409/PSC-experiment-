@@ -14,11 +14,7 @@ union book
 
 int main()
 {
-    union book b;
-
-    /* All members share the same memory, so only the member
-       written last holds a valid value. Hence each member is
-       read and displayed one at a time. */
+    union book b; 
 
     printf("Enter ISBN no: ");
     scanf("%lld", &b.isbn);
