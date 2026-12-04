@@ -1,4 +1,7 @@
-
+/*
+Name     : Ved Dalsaniya
+Roll No. : IT134
+*/
 #include <stdio.h>
 
 void calculateAmount(float p, float r, int n)
