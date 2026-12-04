@@ -1,3 +1,7 @@
+/*
+Name     : Ved Dalsaniya
+Roll No. : IT134
+*/
 #include <stdio.h>
 
 /* appends string t at the end of string s */
