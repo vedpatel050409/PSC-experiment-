@@ -1,4 +1,7 @@
-
+/*
+Name     : Ved Dalsaniya
+Roll No. : IT134
+*/
 #include <stdio.h>
 
 float addition(float a, float b)
